@@ -1,0 +1,8 @@
+# Data files (download from UCI; not stored in the repository)
+*.xlsx
+*.csv
+
+# Jupyter and Python clutter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
